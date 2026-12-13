@@ -19,13 +19,13 @@
     "currency": "CNY",
     "unit": "TON",
     "changePercent": -0.75,
-    "sourceDate": "2026-12-12",
-    "lastCheckedAt": "12.12.2026 14:05",
+    "sourceDate": "2026-12-13",
+    "lastCheckedAt": "13.12.2026 05:54",
     "fetchStatus": "SUCCESS",
     "usdRate": 0.1494,
     "eurRate": 0.1384,
-    "usdTry": 51.2,
-    "eurTry": 55.27
+    "usdTry": 51.23,
+    "eurTry": 55.3
   },
   {
     "id": 2,
@@ -47,13 +47,13 @@
     "currency": "CNY",
     "unit": "TON",
     "changePercent": 0.8,
-    "sourceDate": "2026-12-12",
-    "lastCheckedAt": "12.12.2026 14:05",
+    "sourceDate": "2026-12-13",
+    "lastCheckedAt": "13.12.2026 05:54",
     "fetchStatus": "SUCCESS",
     "usdRate": 0.1494,
     "eurRate": 0.1384,
-    "usdTry": 51.2,
-    "eurTry": 55.27
+    "usdTry": 51.23,
+    "eurTry": 55.3
   },
   {
     "id": 3,
@@ -75,13 +75,13 @@
     "currency": "CNY",
     "unit": "TON",
     "changePercent": 1.71,
-    "sourceDate": "2026-12-12",
-    "lastCheckedAt": "12.12.2026 14:05",
+    "sourceDate": "2026-12-13",
+    "lastCheckedAt": "13.12.2026 05:54",
     "fetchStatus": "SUCCESS",
     "usdRate": 0.1494,
     "eurRate": 0.1384,
-    "usdTry": 51.2,
-    "eurTry": 55.27
+    "usdTry": 51.23,
+    "eurTry": 55.3
   },
   {
     "id": 4,
@@ -103,13 +103,13 @@
     "currency": "CNY",
     "unit": "TON",
     "changePercent": 0.5,
-    "sourceDate": "2026-12-12",
-    "lastCheckedAt": "12.12.2026 14:05",
+    "sourceDate": "2026-12-13",
+    "lastCheckedAt": "13.12.2026 05:54",
     "fetchStatus": "SUCCESS",
     "usdRate": 0.1494,
     "eurRate": 0.1384,
-    "usdTry": 51.2,
-    "eurTry": 55.27
+    "usdTry": 51.23,
+    "eurTry": 55.3
   },
   {
     "id": 5,
@@ -131,13 +131,13 @@
     "currency": "CNY",
     "unit": "TON",
     "changePercent": 0.78,
-    "sourceDate": "2026-12-12",
-    "lastCheckedAt": "12.12.2026 14:05",
+    "sourceDate": "2026-12-13",
+    "lastCheckedAt": "13.12.2026 05:54",
     "fetchStatus": "SUCCESS",
     "usdRate": 0.1494,
     "eurRate": 0.1384,
-    "usdTry": 51.2,
-    "eurTry": 55.27
+    "usdTry": 51.23,
+    "eurTry": 55.3
   },
   {
     "id": 6,
@@ -159,13 +159,13 @@
     "currency": "CNY",
     "unit": "TON",
     "changePercent": 0.52,
-    "sourceDate": "2026-12-12",
-    "lastCheckedAt": "12.12.2026 14:05",
+    "sourceDate": "2026-12-13",
+    "lastCheckedAt": "13.12.2026 05:54",
     "fetchStatus": "SUCCESS",
     "usdRate": 0.1494,
     "eurRate": 0.1384,
-    "usdTry": 51.2,
-    "eurTry": 55.27
+    "usdTry": 51.23,
+    "eurTry": 55.3
   },
   {
     "id": 7,
@@ -187,13 +187,13 @@
     "currency": "CNY",
     "unit": "TON",
     "changePercent": 0.18,
-    "sourceDate": "2026-12-12",
-    "lastCheckedAt": "12.12.2026 14:05",
+    "sourceDate": "2026-12-13",
+    "lastCheckedAt": "13.12.2026 05:54",
     "fetchStatus": "SUCCESS",
     "usdRate": 0.1494,
     "eurRate": 0.1384,
-    "usdTry": 51.2,
-    "eurTry": 55.27
+    "usdTry": 51.23,
+    "eurTry": 55.3
   },
   {
     "id": 8,
@@ -215,13 +215,13 @@
     "currency": "CNY",
     "unit": "TON",
     "changePercent": 6.17,
-    "sourceDate": "2026-12-12",
-    "lastCheckedAt": "12.12.2026 14:05",
+    "sourceDate": "2026-12-13",
+    "lastCheckedAt": "13.12.2026 05:54",
     "fetchStatus": "SUCCESS",
     "usdRate": 0.1494,
     "eurRate": 0.1384,
-    "usdTry": 51.2,
-    "eurTry": 55.27
+    "usdTry": 51.23,
+    "eurTry": 55.3
   },
   {
     "id": 9,
@@ -243,13 +243,13 @@
     "currency": "CNY",
     "unit": "TON",
     "changePercent": 0.92,
-    "sourceDate": "2026-12-12",
-    "lastCheckedAt": "12.12.2026 14:05",
+    "sourceDate": "2026-12-13",
+    "lastCheckedAt": "13.12.2026 05:54",
     "fetchStatus": "SUCCESS",
     "usdRate": 0.1494,
     "eurRate": 0.1384,
-    "usdTry": 51.2,
-    "eurTry": 55.27
+    "usdTry": 51.23,
+    "eurTry": 55.3
   },
   {
     "id": 10,
@@ -271,13 +271,13 @@
     "currency": "CNY",
     "unit": "TON",
     "changePercent": 0.24,
-    "sourceDate": "2026-12-12",
-    "lastCheckedAt": "12.12.2026 14:05",
+    "sourceDate": "2026-12-13",
+    "lastCheckedAt": "13.12.2026 05:54",
     "fetchStatus": "SUCCESS",
     "usdRate": 0.1494,
     "eurRate": 0.1384,
-    "usdTry": 51.2,
-    "eurTry": 55.27
+    "usdTry": 51.23,
+    "eurTry": 55.3
   },
   {
     "id": 11,
@@ -299,13 +299,13 @@
     "currency": "CNY",
     "unit": "TON",
     "changePercent": 1.35,
-    "sourceDate": "2026-12-12",
-    "lastCheckedAt": "12.12.2026 14:05",
+    "sourceDate": "2026-12-13",
+    "lastCheckedAt": "13.12.2026 05:54",
     "fetchStatus": "SUCCESS",
     "usdRate": 0.1494,
     "eurRate": 0.1384,
-    "usdTry": 51.2,
-    "eurTry": 55.27
+    "usdTry": 51.23,
+    "eurTry": 55.3
   },
   {
     "id": 12,
@@ -327,13 +327,13 @@
     "currency": "CNY",
     "unit": "TON",
     "changePercent": -12.17,
-    "sourceDate": "2026-12-12",
-    "lastCheckedAt": "12.12.2026 14:05",
+    "sourceDate": "2026-12-13",
+    "lastCheckedAt": "13.12.2026 05:54",
     "fetchStatus": "SUCCESS",
     "usdRate": 0.1494,
     "eurRate": 0.1384,
-    "usdTry": 51.2,
-    "eurTry": 55.27
+    "usdTry": 51.23,
+    "eurTry": 55.3
   },
   {
     "id": 13,
@@ -355,13 +355,13 @@
     "currency": "CNY",
     "unit": "TON",
     "changePercent": 11.86,
-    "sourceDate": "2026-12-12",
-    "lastCheckedAt": "12.12.2026 14:05",
+    "sourceDate": "2026-12-13",
+    "lastCheckedAt": "13.12.2026 05:54",
     "fetchStatus": "SUCCESS",
     "usdRate": 0.1494,
     "eurRate": 0.1384,
-    "usdTry": 51.2,
-    "eurTry": 55.27
+    "usdTry": 51.23,
+    "eurTry": 55.3
   },
   {
     "id": 14,
@@ -383,13 +383,13 @@
     "currency": "CNY",
     "unit": "TON",
     "changePercent": -0.6,
-    "sourceDate": "2026-12-12",
-    "lastCheckedAt": "12.12.2026 14:05",
+    "sourceDate": "2026-12-13",
+    "lastCheckedAt": "13.12.2026 05:54",
     "fetchStatus": "SUCCESS",
     "usdRate": 0.1494,
     "eurRate": 0.1384,
-    "usdTry": 51.2,
-    "eurTry": 55.27
+    "usdTry": 51.23,
+    "eurTry": 55.3
   },
   {
     "id": 15,
@@ -411,12 +411,12 @@
     "currency": "CNY",
     "unit": "TON",
     "changePercent": -3.03,
-    "sourceDate": "2026-12-12",
-    "lastCheckedAt": "12.12.2026 14:05",
+    "sourceDate": "2026-12-13",
+    "lastCheckedAt": "13.12.2026 05:54",
     "fetchStatus": "SUCCESS",
     "usdRate": 0.1494,
     "eurRate": 0.1384,
-    "usdTry": 51.2,
-    "eurTry": 55.27
+    "usdTry": 51.23,
+    "eurTry": 55.3
   }
 ]
