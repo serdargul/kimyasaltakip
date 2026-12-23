@@ -879,6 +879,14 @@
       "priceEur": 811.74,
       "currency": "CNY",
       "unit": "TON"
+    },
+    {
+      "date": "2026-12-24",
+      "price": 5831.5,
+      "priceUsd": 868.89,
+      "priceEur": 811.74,
+      "currency": "CNY",
+      "unit": "TON"
     }
   ],
   "2": [
@@ -1756,6 +1764,14 @@
     },
     {
       "date": "2026-12-23",
+      "price": 8800,
+      "priceUsd": 1311.2,
+      "priceEur": 1224.96,
+      "currency": "CNY",
+      "unit": "TON"
+    },
+    {
+      "date": "2026-12-24",
       "price": 8800,
       "priceUsd": 1311.2,
       "priceEur": 1224.96,
@@ -2643,6 +2659,14 @@
       "priceEur": 1238.88,
       "currency": "CNY",
       "unit": "TON"
+    },
+    {
+      "date": "2026-12-24",
+      "price": 8900,
+      "priceUsd": 1326.1,
+      "priceEur": 1238.88,
+      "currency": "CNY",
+      "unit": "TON"
     }
   ],
   "4": [
@@ -3504,6 +3528,14 @@
     },
     {
       "date": "2026-12-23",
+      "price": 10000,
+      "priceUsd": 1490,
+      "priceEur": 1392,
+      "currency": "CNY",
+      "unit": "TON"
+    },
+    {
+      "date": "2026-12-24",
       "price": 10000,
       "priceUsd": 1490,
       "priceEur": 1392,
@@ -4391,6 +4423,14 @@
       "priceEur": 1844.4,
       "currency": "CNY",
       "unit": "TON"
+    },
+    {
+      "date": "2026-12-24",
+      "price": 13250,
+      "priceUsd": 1974.25,
+      "priceEur": 1844.4,
+      "currency": "CNY",
+      "unit": "TON"
     }
   ],
   "6": [
@@ -5252,6 +5292,14 @@
     },
     {
       "date": "2026-12-23",
+      "price": 3900,
+      "priceUsd": 581.1,
+      "priceEur": 542.88,
+      "currency": "CNY",
+      "unit": "TON"
+    },
+    {
+      "date": "2026-12-24",
       "price": 3900,
       "priceUsd": 581.1,
       "priceEur": 542.88,
@@ -6139,6 +6187,14 @@
       "priceEur": 641.5,
       "currency": "CNY",
       "unit": "TON"
+    },
+    {
+      "date": "2026-12-24",
+      "price": 4608.5,
+      "priceUsd": 686.67,
+      "priceEur": 641.5,
+      "currency": "CNY",
+      "unit": "TON"
     }
   ],
   "8": [
@@ -7021,6 +7077,14 @@
       "priceEur": 299.28,
       "currency": "CNY",
       "unit": "TON"
+    },
+    {
+      "date": "2026-12-24",
+      "price": 2150,
+      "priceUsd": 320.35,
+      "priceEur": 299.28,
+      "currency": "CNY",
+      "unit": "TON"
     }
   ],
   "9": [
@@ -7882,6 +7946,14 @@
     },
     {
       "date": "2026-12-23",
+      "price": 5500,
+      "priceUsd": 819.5,
+      "priceEur": 765.6,
+      "currency": "CNY",
+      "unit": "TON"
+    },
+    {
+      "date": "2026-12-24",
       "price": 5500,
       "priceUsd": 819.5,
       "priceEur": 765.6,
@@ -8769,6 +8841,14 @@
       "priceEur": 490.68,
       "currency": "CNY",
       "unit": "TON"
+    },
+    {
+      "date": "2026-12-24",
+      "price": 3525,
+      "priceUsd": 525.23,
+      "priceEur": 490.68,
+      "currency": "CNY",
+      "unit": "TON"
     }
   ],
   "11": [
@@ -9646,6 +9726,14 @@
     },
     {
       "date": "2026-12-23",
+      "price": 1500,
+      "priceUsd": 223.5,
+      "priceEur": 208.8,
+      "currency": "CNY",
+      "unit": "TON"
+    },
+    {
+      "date": "2026-12-24",
       "price": 1500,
       "priceUsd": 223.5,
       "priceEur": 208.8,
@@ -10533,6 +10621,14 @@
       "priceEur": 1155.36,
       "currency": "CNY",
       "unit": "TON"
+    },
+    {
+      "date": "2026-12-24",
+      "price": 8300,
+      "priceUsd": 1236.7,
+      "priceEur": 1155.36,
+      "currency": "CNY",
+      "unit": "TON"
     }
   ],
   "13": [
@@ -11394,6 +11490,14 @@
     },
     {
       "date": "2026-12-23",
+      "price": 2950,
+      "priceUsd": 439.55,
+      "priceEur": 410.64,
+      "currency": "CNY",
+      "unit": "TON"
+    },
+    {
+      "date": "2026-12-24",
       "price": 2950,
       "priceUsd": 439.55,
       "priceEur": 410.64,
@@ -12281,6 +12385,14 @@
       "priceEur": 326.15,
       "currency": "CNY",
       "unit": "TON"
+    },
+    {
+      "date": "2026-12-24",
+      "price": 2343,
+      "priceUsd": 349.11,
+      "priceEur": 326.15,
+      "currency": "CNY",
+      "unit": "TON"
     }
   ],
   "15": [
@@ -13158,6 +13270,14 @@
     },
     {
       "date": "2026-12-23",
+      "price": 3200,
+      "priceUsd": 476.8,
+      "priceEur": 445.44,
+      "currency": "CNY",
+      "unit": "TON"
+    },
+    {
+      "date": "2026-12-24",
       "price": 3200,
       "priceUsd": 476.8,
       "priceEur": 445.44,
